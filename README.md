@@ -1,2 +1,1 @@
-Hi
-omlouvam se :- michal bezdek
+Hi 
