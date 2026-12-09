@@ -1,3 +1,3 @@
 Hi 
 fotku neotevirat adame ano
-doporučeni nekoukat agresivni fotka sance dostat línou nemoc
+, doporučeni nekoukat agresivni fotka sance dostat línou nemoc
